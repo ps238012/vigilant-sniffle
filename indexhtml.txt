@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>猫カフェ Funifuni</title>
+  <meta name="description" content="猫カフェ Funifuni の公式ページ — ふわふわの猫たちとゆったり過ごす時間を。営業時間・料金・アクセスはこちら。" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <img src="images/logo.png" alt="猫カフェ Funifuni ロゴ" />
+      </a>
+
+      <nav id="mainNav" class="nav">
+        <a href="#top" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">店舗について</a>
+        <a href="#cats" class="nav-link">在籍猫</a>
+        <a href="#access" class="nav-link">アクセス</a>
+        <a href="#contact" class="nav-link btn-outline">ご予約</a>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>ふわふわと、ひと息。</h1>
+          <p class="lead">猫カフェ Funifuni で、猫たちとの特別な時間を。ドリンク・軽食完備、初心者も歓迎です。</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn primary">ご予約・お問い合わせ</a>
+            <a href="#about" class="btn ghost">詳しく見る</a>
+          </div>
+
+          <ul class="info-list">
+            <li><strong>営業時間</strong><span>11:00 — 20:00（最終入店 19:00）</span></li>
+            <li><strong>定休日</strong><span>水曜日</span></li>
+            <li><strong>料金</strong><span>30分 600円〜（ワンドリンク付）</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image">
+            <img src="images/hero.jpg" alt="店内・猫の写真" />
+          </div>
+          <div class="floating-card">
+            <h4>今日のおすすめ</h4>
+            <p>まったり猫たちと過ごす特別パック</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Service -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-img">
+          <img src="images/cafe-interior.jpg" alt="店内の様子" />
+        </div>
+        <div class="about-text">
+          <h2>猫カフェ Funifuni について</h2>
+          <p>当店は猫の福祉を第一に、ゆったりとした空間でお客様と猫が安心して過ごせるよう運営しています。初心者の方へもスタッフが優しくご案内します。</p>
+          <ul>
+            <li>完全禁煙・Wi-Fi完備</li>
+            <li>キッズスペース・貸切プランあり</li>
+            <li>感染症対策を徹底しています</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cats -->
+    <section id="cats" class="section cats">
+      <div class="container">
+        <h2 class="section-title">在籍猫</h2>
+        <div class="cats-grid">
+          <article class="cat-card">
+            <img src="images/cat-1.jpg" alt="猫の写真1" />
+            <h3>モモ</h3>
+            <p>甘えん坊な女の子。抱っこは苦手だけど寄り添うのが大好き。</p>
+          </article>
+
+          <article class="cat-card">
+            <img src="images/cat-2.jpg" alt="猫の写真2" />
+            <h3>クロ</h3>
+            <p>遊び好きでボール遊びが得意。エネルギッシュな男の子。</p>
+          </article>
+
+          <article class="cat-card placeholder">
+            <div class="placeholder-box">写真差し替え</div>
+            <h3>他にも多数</h3>
+            <p>季節ごとに新しい猫がやってきます。詳しくは店内掲示をご覧ください。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section id="access" class="section access">
+      <div class="container access-grid">
+        <div>
+          <h2>アクセス</h2>
+          <p>〒700-0000 岡山県〇〇市〇丁目 — 最寄り駅：〇〇駅 徒歩6分</p>
+          <ul>
+            <li>駐車場：近隣のコインパーキングをご利用ください</li>
+            <li>予約優先制・当日空きがあれば入店可</li>
+          </ul>
+        </div>
+        <div class="map-placeholder">Google マップ埋め込み場所</div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>ご予約・お問い合わせ</h2>
+          <p>ご予約はフォームまたはお電話で承ります。団体利用・貸切は事前相談ください。</p>
+          <p class="phone">電話：090-1234-5678</p>
+        </div>
+
+        <form id="contactForm" class="contact-form" onsubmit="return handleForm(event)">
+          <label>
+            <span>お名前</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>メール</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>来店日時（希望）</span>
+            <input type="datetime-local" name="datetime" />
+          </label>
+          <label>
+            <span>メッセージ</span>
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <button type="submit" class="btn primary">送信する</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> 猫カフェ Funifuni</div>
+      <div class="footer-links">
+        <a href="#">利用規約</a>
+        <a href="#">プライバシー</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
